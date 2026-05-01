@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SkinSign Beauty – Epilare Definitivă Laser Brașov</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@200;300;400;500&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --cream:#F9F5EF;
+  --cream2:#EDE6D8;
+  --champagne:#E8D5B5;
+  --gold:#C9A96E;
+  --gold-light:#DFC08A;
+  --gold-dark:#A07840;
+  --charcoal:#141210;
+  --charcoal2:#1E1A16;
+  --charcoal3:#28231D;
+  --muted:#8A7D71;
+  --text-light:#B0A090;
+  --nav-h:80px;
+}
+html{scroll-behavior:smooth}
+body{font-family:'Jost',sans-serif;background:var(--charcoal);color:var(--cream);overflow-x:hidden}
+::-webkit-scrollbar{width:3px}
+::-webkit-scrollbar-track{background:var(--charcoal)}
+::-webkit-scrollbar-thumb{background:var(--gold);border-radius:2px}
+
+/* ── NAV ── */
+nav{position:fixed;top:0;left:0;right:0;z-index:1000;height:var(--nav-h);display:flex;align-items:center;justify-content:space-between;padding:0 56px;transition:background .5s,border-color .5s}
+nav.scrolled{background:rgba(20,18,16,0.94);backdrop-filter:blur(16px);border-bottom:0.5px solid rgba(201,169,110,0.18)}
+.nav-logo{display:flex;align-items:center;gap:14px;text-decoration:none;flex-shrink:0}
+.logo-mark{width:46px;height:46px;flex-shrink:0}
+.logo-text{display:flex;flex-direction:column;line-height:1}
+.logo-text .l1{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:500;letter-spacing:0.1em;color:var(--cream)}
+.logo-text .l2{font-size:8.5px;font-weight:300;letter-spacing:0.35em;color:var(--gold);text-transform:uppercase;margin-top:4px}
+.nav-links{display:flex;align-items:center;gap:36px;list-style:none}
+.nav-links a{font-size:10px;font-weight:400;letter-spacing:0.22em;text-transform:uppercase;color:var(--text-light);text-decoration:none;transition:color .3s}
+.nav-links a:hover{color:var(--gold)}
+.nav-cta-link{border:0.5px solid rgba(201,169,110,0.5)!important;color:var(--gold)!important;padding:9px 22px;transition:background .3s,color .3s!important}
+.nav-cta-link:hover{background:var(--gold)!important;color:var(--charcoal)!important}
+.hamburger{display:none;flex-direction:column;gap:6px;background:none;border:none;cursor:pointer;padding:6px;z-index:1100}
+.hamburger span{display:block;width:22px;height:0.5px;background:var(--cream);transition:all .35s}
+.hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg)}
+.hamburger.open span:nth-child(2){opacity:0}
+.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg)}
+.mobile-overlay{position:fixed;inset:0;z-index:999;background:rgba(20,18,16,0.98);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:44px;transform:translateX(100%);transition:transform .45s cubic-bezier(.77,0,.175,1)}
+.mobile-overlay.open{transform:translateX(0)}
+.mobile-overlay a{font-family:'Cormorant Garamond',serif;font-size:34px;font-weight:300;letter-spacing:0.05em;color:var(--cream);text-decoration:none;transition:color .3s}
+.mobile-overlay a:hover{color:var(--gold)}
+
+/* ── HERO ── */
+#hero{position:relative;height:100vh;min-height:680px;display:flex;align-items:center;overflow:hidden}
+.hero-bg{position:absolute;inset:0;background:radial-gradient(ellipse at 20% 60%,rgba(201,169,110,0.08) 0%,transparent 55%),radial-gradient(ellipse at 75% 25%,rgba(201,169,110,0.04) 0%,transparent 50%),#100E0B}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(201,169,110,0.035) 1px,transparent 1px),linear-gradient(90deg,rgba(201,169,110,0.035) 1px,transparent 1px);background-size:64px 64px;mask-image:linear-gradient(to right,transparent 0%,black 25%,black 65%,transparent 100%)}
+.hero-right{position:absolute;right:0;top:0;bottom:0;width:46%;display:flex;flex-direction:column;border-left:0.5px solid rgba(201,169,110,0.12)}
+.photo-slot{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:rgba(201,169,110,0.02);cursor:pointer;position:relative;overflow:hidden;transition:background .3s}
+.photo-slot:hover{background:rgba(201,169,110,0.05)}
+.photo-slot+.photo-slot{border-top:0.5px solid rgba(201,169,110,0.1)}
+.ph-label{display:flex;flex-direction:column;align-items:center;gap:12px;position:relative;z-index:1}
+.ph-ring{width:52px;height:52px;border-radius:50%;border:0.5px solid rgba(201,169,110,0.25);display:flex;align-items:center;justify-content:center}
+.ph-txt{font-size:9px;letter-spacing:0.28em;text-transform:uppercase;color:var(--text-light);opacity:.4}
+.hero-content{position:relative;z-index:2;padding:0 0 0 56px;max-width:54%}
+.eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:34px}
+.eyebrow::before{content:'';display:block;width:36px;height:0.5px;background:var(--gold)}
+.eyebrow span{font-size:9.5px;font-weight:400;letter-spacing:0.32em;text-transform:uppercase;color:var(--gold)}
+.hero-h1{font-family:'Cormorant Garamond',serif;font-size:clamp(50px,5.8vw,82px);font-weight:300;line-height:1.08;letter-spacing:-0.01em;color:var(--cream);margin-bottom:10px}
+.hero-h1 em{font-style:italic;color:var(--gold)}
+.hero-sub{font-family:'Cormorant Garamond',serif;font-size:clamp(16px,1.9vw,24px);font-weight:300;font-style:italic;color:var(--text-light);margin-bottom:28px;letter-spacing:0.02em}
+.hero-p{font-size:12.5px;font-weight:300;line-height:1.95;color:var(--text-light);max-width:430px;margin-bottom:48px;letter-spacing:0.025em}
+.ctas{display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+.btn-gold{background:var(--gold);color:var(--charcoal);padding:15px 38px;font-family:'Jost',sans-serif;font-size:9.5px;font-weight:500;letter-spacing:0.3em;text-transform:uppercase;text-decoration:none;display:inline-block;border:none;cursor:pointer;transition:background .3s,transform .2s}
+.btn-gold:hover{background:var(--champagne);transform:translateY(-2px)}
+.btn-outline{background:transparent;color:var(--cream);padding:14px 38px;font-family:'Jost',sans-serif;font-size:9.5px;font-weight:300;letter-spacing:0.3em;text-transform:uppercase;text-decoration:none;display:inline-block;border:0.5px solid rgba(249,245,239,0.25);transition:border-color .3s,color .3s}
+.btn-outline:hover{border-color:var(--gold);color:var(--gold)}
+.hero-scroll{position:absolute;bottom:44px;left:56px;display:flex;align-items:center;gap:12px;z-index:2}
+.scroll-line{width:44px;height:0.5px;background:linear-gradient(to right,var(--gold),transparent);animation:scrollW 2.2s ease-in-out infinite}
+@keyframes scrollW{0%,100%{opacity:.25}50%{opacity:1}}
+.scroll-txt{font-size:9px;letter-spacing:0.28em;text-transform:uppercase;color:var(--text-light);opacity:.35}
+
+/* ── MARQUEE ── */
+.strip{background:var(--gold);padding:15px 0;overflow:hidden;display:flex}
+.strip-track{display:flex;animation:marquee 24s linear infinite;white-space:nowrap}
+.strip-item{display:inline-flex;align-items:center;gap:10px;padding:0 32px;font-size:9.5px;font-weight:500;letter-spacing:0.22em;text-transform:uppercase;color:var(--charcoal)}
+.strip-item::after{content:'✦';font-size:7px;opacity:.45}
+@keyframes marquee{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
+
+/* ── SECTIONS BASE ── */
+section{padding:112px 56px}
+.sec-eyebrow{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+.sec-eyebrow::before{content:'';display:block;width:28px;height:0.5px;background:var(--gold)}
+.sec-eyebrow span{font-size:9.5px;font-weight:400;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold)}
+.sec-title{font-family:'Cormorant Garamond',serif;font-size:clamp(36px,4vw,58px);font-weight:300;line-height:1.1;color:var(--cream);margin-bottom:18px}
+.sec-title em{font-style:italic;color:var(--gold)}
+.sec-desc{font-size:12.5px;font-weight:300;line-height:1.9;color:var(--text-light);letter-spacing:0.02em;max-width:520px;margin-bottom:60px}
+
+/* ── WHY ── */
+#why{background:var(--charcoal2)}
+.why-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;border:0.5px solid rgba(201,169,110,0.12)}
+.why-card{padding:48px 44px;border-right:0.5px solid rgba(201,169,110,0.12);border-bottom:0.5px solid rgba(201,169,110,0.12);transition:background .4s}
+.why-card:hover{background:rgba(201,169,110,0.04)}
+.why-card:nth-child(2n){border-right:none}
+.why-card:nth-last-child(-n+2){border-bottom:none}
+.why-num{font-family:'Cormorant Garamond',serif;font-size:52px;font-weight:300;color:rgba(201,169,110,0.12);line-height:1;margin-bottom:18px}
+.why-card h3{font-family:'Cormorant Garamond',serif;font-size:22px;font-weight:400;color:var(--cream);margin-bottom:12px;letter-spacing:0.02em}
+.why-card p{font-size:12px;font-weight:300;line-height:1.85;color:var(--text-light);letter-spacing:0.02em}
+.gold-dot{width:5px;height:5px;background:var(--gold);border-radius:50%;margin-bottom:22px}
+
+/* ── PRICING ── */
+#pricing{background:var(--charcoal)}
+.pricing-intro{max-width:600px;margin-bottom:52px}
+.pricing-intro .sec-title{margin-bottom:12px}
+.pricing-intro .sec-desc{margin-bottom:0}
+.pricing-tabs{display:flex;gap:0;margin-bottom:56px;border:0.5px solid rgba(201,169,110,0.2);width:fit-content}
+.tab-btn{padding:12px 36px;font-family:'Jost',sans-serif;font-size:9.5px;font-weight:400;letter-spacing:0.22em;text-transform:uppercase;color:var(--text-light);background:transparent;border:none;cursor:pointer;transition:color .3s,background .3s;border-right:0.5px solid rgba(201,169,110,0.2)}
+.tab-btn:last-child{border-right:none}
+.tab-btn.active{background:var(--gold);color:var(--charcoal);font-weight:500}
+.tab-btn:not(.active):hover{color:var(--gold)}
+.pricing-panel{display:none}
+.pricing-panel.active{display:block}
+.price-section-title{font-family:'Cormorant Garamond',serif;font-size:13px;font-weight:400;letter-spacing:0.25em;text-transform:uppercase;color:var(--gold);margin:0 0 24px;padding-bottom:10px;border-bottom:0.5px solid rgba(201,169,110,0.15)}
+.price-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 56px;margin-bottom:44px}
+.price-row{display:flex;align-items:baseline;justify-content:space-between;padding:13px 0;border-bottom:0.5px solid rgba(201,169,110,0.07);gap:12px}
+.price-row:last-child{border-bottom:none}
+.price-name{font-size:12px;font-weight:300;color:var(--cream);letter-spacing:0.02em}
+.price-dots{flex:1;height:0.5px;background:repeating-linear-gradient(to right,rgba(201,169,110,0.18) 0,rgba(201,169,110,0.18) 4px,transparent 4px,transparent 8px);margin:0 10px;position:relative;top:-4px}
+.price-val{font-size:12px;font-weight:400;color:var(--gold);white-space:nowrap;letter-spacing:0.05em}
+.package-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(201,169,110,0.12)}
+.pkg-card{background:var(--charcoal);padding:40px 32px;transition:background .3s}
+.pkg-card:hover{background:var(--charcoal3)}
+.pkg-label{font-size:9px;font-weight:400;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold);margin-bottom:16px}
+.pkg-price{font-family:'Cormorant Garamond',serif;font-size:52px;font-weight:300;color:var(--cream);line-height:1;margin-bottom:4px}
+.pkg-price span{font-size:18px;font-weight:300;color:var(--muted)}
+.pkg-zones{font-size:11.5px;font-weight:300;line-height:1.8;color:var(--text-light);margin-top:18px;letter-spacing:0.02em}
+.price-notice{margin-top:36px;padding:22px 28px;border:0.5px solid rgba(201,169,110,0.15);display:flex;align-items:flex-start;gap:14px}
+.price-notice::before{content:'✦';color:var(--gold);font-size:10px;flex-shrink:0;margin-top:2px}
+.price-notice p{font-size:11px;font-weight:300;line-height:1.7;color:var(--text-light);letter-spacing:0.03em}
+.pricing-cta{margin-top:52px;display:flex;align-items:center;gap:20px;flex-wrap:wrap}
+
+/* ── TECH ── */
+#tech{background:var(--charcoal2)}
+.tech-inner{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.wave-list{display:flex;flex-direction:column;gap:0;border:0.5px solid rgba(201,169,110,0.12)}
+.wave-item{padding:24px 28px;border-bottom:0.5px solid rgba(201,169,110,0.1);display:flex;gap:20px;align-items:flex-start;transition:background .3s}
+.wave-item:last-child{border-bottom:none}
+.wave-item:hover{background:rgba(201,169,110,0.04)}
+.wave-nm{font-family:'Cormorant Garamond',serif;font-size:18px;font-weight:400;color:var(--gold);flex-shrink:0;min-width:96px}
+.wave-info h4{font-size:12px;font-weight:400;color:var(--cream);margin-bottom:6px;letter-spacing:0.05em}
+.wave-info p{font-size:11px;font-weight:300;line-height:1.7;color:var(--text-light)}
+.tech-right{display:flex;flex-direction:column;gap:22px}
+.cert-box{padding:34px;border:0.5px solid rgba(201,169,110,0.15);background:rgba(201,169,110,0.03)}
+.cert-icon{margin-bottom:16px;font-size:22px}
+.cert-box h3{font-family:'Cormorant Garamond',serif;font-size:21px;font-weight:400;color:var(--cream);margin-bottom:10px}
+.cert-box p{font-size:11.5px;font-weight:300;line-height:1.75;color:var(--text-light)}
+.skin-types{padding:30px;background:rgba(201,169,110,0.04);border:0.5px solid rgba(201,169,110,0.15)}
+.skin-types h4{font-size:9.5px;font-weight:400;letter-spacing:0.25em;text-transform:uppercase;color:var(--gold);margin-bottom:18px}
+.skin-row{display:flex;gap:7px;flex-wrap:wrap}
+.skin-pill{padding:7px 14px;border:0.5px solid rgba(201,169,110,0.2);font-size:10px;font-weight:300;color:var(--text-light);letter-spacing:0.05em}
+.skin-pill.on{background:var(--gold);color:var(--charcoal);border-color:var(--gold);font-weight:500}
+
+/* ── REVIEWS ── */
+#reviews{background:var(--charcoal)}
+.reviews-header{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:56px;flex-wrap:wrap}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(201,169,110,0.1);margin-bottom:40px}
+.review-card{background:var(--charcoal);padding:36px 32px;transition:background .3s}
+.review-card:hover{background:var(--charcoal2)}
+.review-stars{display:flex;gap:4px;margin-bottom:20px}
+.star{color:var(--gold);font-size:13px}
+.review-text{font-family:'Cormorant Garamond',serif;font-size:17px;font-weight:300;font-style:italic;line-height:1.65;color:var(--cream);margin-bottom:20px}
+.review-author{font-size:10px;font-weight:400;letter-spacing:0.2em;text-transform:uppercase;color:var(--text-light)}
+.review-date{font-size:10px;font-weight:300;color:var(--muted);margin-top:4px}
+
+/* Add review form */
+.add-review{border:0.5px solid rgba(201,169,110,0.15);padding:44px;background:rgba(201,169,110,0.02)}
+.add-review-title{font-family:'Cormorant Garamond',serif;font-size:28px;font-weight:300;color:var(--cream);margin-bottom:8px}
+.add-review-sub{font-size:11.5px;font-weight:300;color:var(--text-light);margin-bottom:36px;letter-spacing:0.02em;line-height:1.7}
+.review-form{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.form-group{display:flex;flex-direction:column;gap:8px}
+.form-group.full{grid-column:1/-1}
+.form-label{font-size:9px;font-weight:400;letter-spacing:0.28em;text-transform:uppercase;color:var(--gold)}
+.form-input,.form-textarea{background:rgba(249,245,239,0.04);border:0.5px solid rgba(201,169,110,0.2);padding:13px 16px;font-family:'Jost',sans-serif;font-size:12px;font-weight:300;color:var(--cream);outline:none;transition:border-color .3s;width:100%;letter-spacing:0.03em}
+.form-input:focus,.form-textarea:focus{border-color:rgba(201,169,110,0.5)}
+.form-input::placeholder,.form-textarea::placeholder{color:var(--muted);opacity:.6}
+.form-textarea{resize:vertical;min-height:110px}
+.star-select{display:flex;gap:6px;margin-top:4px}
+.star-btn{background:none;border:none;cursor:pointer;font-size:20px;color:rgba(201,169,110,0.25);transition:color .2s;padding:2px}
+.star-btn.active{color:var(--gold)}
+.form-submit{background:var(--gold);color:var(--charcoal);padding:14px 38px;font-family:'Jost',sans-serif;font-size:9.5px;font-weight:500;letter-spacing:0.3em;text-transform:uppercase;border:none;cursor:pointer;transition:background .3s,transform .2s;margin-top:8px}
+.form-submit:hover{background:var(--champagne);transform:translateY(-1px)}
+.review-success{display:none;padding:20px;background:rgba(201,169,110,0.08);border:0.5px solid rgba(201,169,110,0.25);font-size:12px;font-weight:300;color:var(--cream);letter-spacing:0.03em;line-height:1.7;margin-top:20px}
+
+/* empty state */
+.reviews-empty{grid-column:1/-1;padding:60px 40px;text-align:center;background:var(--charcoal)}
+.reviews-empty p{font-family:'Cormorant Garamond',serif;font-size:20px;font-weight:300;font-style:italic;color:var(--text-light)}
+.reviews-empty span{display:block;font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:var(--muted);margin-top:10px}
+
+/* ── CONTACT ── */
+#contact{background:var(--charcoal2);text-align:center;padding:120px 56px;position:relative;overflow:hidden}
+#contact::before{content:'';position:absolute;top:0;left:50%;transform:translateX(-50%);width:0.5px;height:80px;background:linear-gradient(to bottom,transparent,var(--gold))}
+.contact-intro{font-family:'Cormorant Garamond',serif;font-size:clamp(40px,4.5vw,66px);font-weight:300;line-height:1.1;color:var(--cream);margin:60px auto 16px;max-width:760px}
+.contact-intro em{font-style:italic;color:var(--gold)}
+.contact-sub{font-size:12.5px;font-weight:300;line-height:1.85;color:var(--text-light);max-width:480px;margin:0 auto 52px;letter-spacing:0.02em}
+.contact-ctas{display:flex;align-items:center;justify-content:center;gap:20px;flex-wrap:wrap;margin-bottom:72px}
+.contact-info{display:flex;align-items:center;justify-content:center;gap:48px;flex-wrap:wrap;padding-top:48px;border-top:0.5px solid rgba(201,169,110,0.12)}
+.info-item{display:flex;flex-direction:column;align-items:center;gap:8px}
+.info-label{font-size:9px;letter-spacing:0.3em;text-transform:uppercase;color:var(--gold)}
+.info-value{font-size:13px;font-weight:300;color:var(--cream);letter-spacing:0.05em}
+.info-value a{color:var(--cream);text-decoration:none;transition:color .3s}
+.info-value a:hover{color:var(--gold)}
+
+/* ── FOOTER ── */
+footer{padding:28px 56px;border-top:0.5px solid rgba(201,169,110,0.1);display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.footer-copy{font-size:10px;font-weight:300;color:var(--muted);letter-spacing:0.1em}
+.footer-links{display:flex;gap:28px}
+.footer-links a{font-size:10px;font-weight:300;color:var(--muted);text-decoration:none;letter-spacing:0.1em;transition:color .3s}
+.footer-links a:hover{color:var(--gold)}
+
+/* ── ANIMATIONS ── */
+.fade-in{opacity:0;transform:translateY(26px);transition:opacity .85s ease,transform .85s ease}
+.fade-in.visible{opacity:1;transform:translateY(0)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:900px){
+  nav{padding:0 24px}
+  .nav-links{display:none}
+  .hamburger{display:flex}
+  #hero{flex-direction:column;height:auto;padding-top:var(--nav-h)}
+  .hero-right{position:relative;width:100%;height:320px;border-left:none;border-top:0.5px solid rgba(201,169,110,0.12);flex-direction:row}
+  .photo-slot+.photo-slot{border-top:none;border-left:0.5px solid rgba(201,169,110,0.1)}
+  .hero-content{max-width:100%;padding:56px 24px 48px}
+  .hero-scroll{display:none}
+  .why-grid{grid-template-columns:1fr}
+  .why-card{border-right:none!important}
+  .why-card:nth-last-child(-n+2){border-bottom:0.5px solid rgba(201,169,110,0.12)!important}
+  .why-card:last-child{border-bottom:none!important}
+  .price-cols{grid-template-columns:1fr}
+  .package-grid{grid-template-columns:1fr}
+  .reviews-grid{grid-template-columns:1fr}
+  .tech-inner{grid-template-columns:1fr;gap:44px}
+  section{padding:72px 24px}
+  .contact-info{gap:28px}
+  footer{padding:22px 24px}
+  .pricing-tabs{width:100%;overflow-x:auto}
+  .tab-btn{padding:11px 20px;font-size:9px}
+  .add-review{padding:28px 20px}
+  .review-form{grid-template-columns:1fr}
+  .form-group.full{grid-column:unset}
+  .reviews-header{flex-direction:column;align-items:flex-start}
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="#" class="nav-logo">
+    <svg class="logo-mark" viewBox="0 0 46 46" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="23" cy="23" r="21.5" stroke="#C9A96E" stroke-width="0.8"/>
+      <g transform="translate(23,23)">
+        <ellipse rx="2.2" ry="7.5" fill="#C9A96E" opacity="0.85" transform="rotate(0) translate(0,-3.5)"/>
+        <ellipse rx="2.2" ry="7.5" fill="#C9A96E" opacity="0.65" transform="rotate(45) translate(0,-3.5)"/>
+        <ellipse rx="2.2" ry="7.5" fill="#C9A96E" opacity="0.85" transform="rotate(90) translate(0,-3.5)"/>
+        <ellipse rx="2.2" ry="7.5" fill="#C9A96E" opacity="0.65" transform="rotate(135) translate(0,-3.5)"/>
+        <ellipse rx="2.2" ry="7.5" fill="#C9A96E" opacity="0.85" transform="rotate(180) translate(0,-3.5)"/>
+        <ellipse rx="2.2" ry="7.5" fill="#C9A96E" opacity="0.65" transform="rotate(225) translate(0,-3.5)"/>
+        <ellipse rx="2.2" ry="7.5" fill="#C9A96E" opacity="0.85" transform="rotate(270) translate(0,-3.5)"/>
+        <ellipse rx="2.2" ry="7.5" fill="#C9A96E" opacity="0.65" transform="rotate(315) translate(0,-3.5)"/>
+        <circle r="3.2" fill="#C9A96E"/>
+        <circle r="1.5" fill="#141210"/>
+      </g>
+    </svg>
+    <div class="logo-text">
+      <span class="l1">SkinSign</span>
+      <span class="l2">Beauty</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#why">De ce noi</a></li>
+    <li><a href="#pricing">Prețuri</a></li>
+    <li><a href="#tech">Tehnologie</a></li>
+    <li><a href="#reviews">Recenzii</a></li>
+    <li><a href="#contact" class="nav-cta-link">Programează-te</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Meniu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-overlay" id="mobileMenu">
+  <a href="#why" class="mob-link">De ce noi</a>
+  <a href="#pricing" class="mob-link">Prețuri</a>
+  <a href="#tech" class="mob-link">Tehnologie</a>
+  <a href="#reviews" class="mob-link">Recenzii</a>
+  <a href="#contact" class="mob-link">Programează-te</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-right">
+    <div class="photo-slot">
+      <div class="ph-label">
+        <div class="ph-ring">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(201,169,110,0.38)" stroke-width="1.2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21,15 16,10 5,21"/></svg>
+        </div>
+        <p class="ph-txt">Adaugă fotografie</p>
+      </div>
+    </div>
+    <div class="photo-slot">
+      <div class="ph-label">
+        <div class="ph-ring">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="rgba(201,169,110,0.38)" stroke-width="1.2" stroke-linecap="round"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21,15 16,10 5,21"/></svg>
+        </div>
+        <p class="ph-txt">Adaugă fotografie</p>
+      </div>
+    </div>
+  </div>
+  <div class="hero-content">
+    <div class="eyebrow"><span>Brașov · Strada Berzei 8F</span></div>
+    <h1 class="hero-h1">Epilare<br>definitivă,<br><em>cu adevărat.</em></h1>
+    <p class="hero-sub">Nu doar promisiuni. Rezultate vizibile, durabil.</p>
+    <p class="hero-p">Tehnologie cu 3 lungimi de undă — Alexandrite, Diodă și Nd:YAG — care funcționează pentru orice tip de ten, inclusiv pielea închisă la culoare. Fiecare ședință, un pas mai aproape de o piele liberă.</p>
+    <div class="ctas">
+      <a href="tel:0724310818" class="btn-gold">Sună acum · 0724 310 818</a>
+      <a href="#pricing" class="btn-outline">Vezi prețurile</a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <div class="scroll-line"></div>
+    <span class="scroll-txt">Descoperă</span>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="strip" aria-hidden="true">
+  <div class="strip-track">
+    <span class="strip-item">Epilare Definitivă cu Laser</span>
+    <span class="strip-item">3 Lungimi de Undă</span>
+    <span class="strip-item">Toate Tipurile de Ten</span>
+    <span class="strip-item">Echipament Certificat</span>
+    <span class="strip-item">Testat Clinic</span>
+    <span class="strip-item">Brașov · Berzei 8F</span>
+    <span class="strip-item">Epilare Definitivă cu Laser</span>
+    <span class="strip-item">3 Lungimi de Undă</span>
+    <span class="strip-item">Toate Tipurile de Ten</span>
+    <span class="strip-item">Echipament Certificat</span>
+    <span class="strip-item">Testat Clinic</span>
+    <span class="strip-item">Brașov · Berzei 8F</span>
+  </div>
+</div>
+
+<!-- WHY -->
+<section id="why">
+  <div class="sec-eyebrow fade-in"><span>De ce SkinSign Beauty</span></div>
+  <h2 class="sec-title fade-in">Nu toate laserele<br><em>sunt la fel.</em></h2>
+  <p class="sec-desc fade-in">Diferența dintre o epilare care funcționează și una care dezamăgește e echipamentul, tehnicianul și protocolul. Noi nu facem compromisuri la niciunul.</p>
+  <div class="why-grid">
+    <div class="why-card fade-in">
+      <div class="why-num">01</div>
+      <div class="gold-dot"></div>
+      <h3>3 lungimi de undă într-un singur dispozitiv</h3>
+      <p>Alexandrite pentru ten deschis, Diodă pentru versatilitate maximă, Nd:YAG pentru pielea închisă la culoare — o combinație care acoperă tipurile de ten I–VI. Nu mai există „nu merge pe tenul meu".</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-num">02</div>
+      <div class="gold-dot"></div>
+      <h3>Echipament certificat și testat clinic</h3>
+      <p>Lucrăm exclusiv cu aparatură profesională certificată medical. Fiecare parametru e calibrat pentru eficiență maximă și confort — nu pentru viteza ședinței.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-num">03</div>
+      <div class="gold-dot"></div>
+      <h3>Prețul rămâne fix pe toată durata tratamentului</h3>
+      <p>Nicio surpriză la a cincea ședință. Prețul pe care îl stabilești astăzi e prețul cu care termini tratamentul. Corectitudinea nu e un bonus — e standardul nostru minim.</p>
+    </div>
+    <div class="why-card fade-in">
+      <div class="why-num">04</div>
+      <div class="gold-dot"></div>
+      <h3>Rezultate reale, nu ședințe fără capăt</h3>
+      <p>Combinația corectă de lungimi de undă înseamnă că fiecare ședință lucrează eficient. Mai puțin timp în salon, piele mai liberă — pentru că știm ce facem.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+  <div class="pricing-intro">
+    <div class="sec-eyebrow fade-in"><span>Prețuri</span></div>
+    <h2 class="sec-title fade-in">Alege încrederea<br><em>zi de zi</em></h2>
+    <p class="sec-desc fade-in">Investește în confortul tău și bucură-te de o piele mereu fresh. Prețurile se mențin pe toată durata tratamentului — nicio surpriză, nicio renegociere.</p>
+  </div>
+
+  <div class="pricing-tabs fade-in">
+    <button class="tab-btn active" data-tab="doamne">Doamne</button>
+    <button class="tab-btn" data-tab="domni">Domni</button>
+    <button class="tab-btn" data-tab="pachete">Pachete</button>
+  </div>
+
+  <!-- DOAMNE -->
+  <div class="pricing-panel active" id="tab-doamne">
+    <p class="price-section-title">Față &amp; Zone mici</p>
+    <div class="price-cols">
+      <div>
+        <div class="price-row"><span class="price-name">Mustață</span><span class="price-dots"></span><span class="price-val">50 lei</span></div>
+        <div class="price-row"><span class="price-name">Bărbie</span><span class="price-dots"></span><span class="price-val">50 lei</span></div>
+        <div class="price-row"><span class="price-name">Perciuni</span><span class="price-dots"></span><span class="price-val">50 lei</span></div>
+        <div class="price-row"><span class="price-name">Pomeți</span><span class="price-dots"></span><span class="price-val">50 lei</span></div>
+        <div class="price-row"><span class="price-name">Facial total</span><span class="price-dots"></span><span class="price-val">130 lei</span></div>
+        <div class="price-row"><span class="price-name">Linie albă</span><span class="price-dots"></span><span class="price-val">50 lei</span></div>
+      </div>
+      <div>
+        <div class="price-row"><span class="price-name">Areole</span><span class="price-dots"></span><span class="price-val">50 lei</span></div>
+        <div class="price-row"><span class="price-name">Axile</span><span class="price-dots"></span><span class="price-val">70 lei</span></div>
+        <div class="price-row"><span class="price-name">Gât / Piept / Lombar</span><span class="price-dots"></span><span class="price-val">70 lei</span></div>
+        <div class="price-row"><span class="price-name">Linie bikini</span><span class="price-dots"></span><span class="price-val">70 lei</span></div>
+        <div class="price-row"><span class="price-name">Inghinal parțial</span><span class="price-dots"></span><span class="price-val">100 lei</span></div>
+        <div class="price-row"><span class="price-name">Inghinal total</span><span class="price-dots"></span><span class="price-val">150 lei</span></div>
+      </div>
+    </div>
+    <p class="price-section-title">Brațe &amp; Trunchi</p>
+    <div class="price-cols">
+      <div>
+        <div class="price-row"><span class="price-name">Antebrațe / brațe superioare</span><span class="price-dots"></span><span class="price-val">90 lei</span></div>
+        <div class="price-row"><span class="price-name">Brațe total</span><span class="price-dots"></span><span class="price-val">180 lei</span></div>
+        <div class="price-row"><span class="price-name">Spate total</span><span class="price-dots"></span><span class="price-val">180 lei</span></div>
+        <div class="price-row"><span class="price-name">Abdomen parțial</span><span class="price-dots"></span><span class="price-val">50 lei</span></div>
+        <div class="price-row"><span class="price-name">Abdomen</span><span class="price-dots"></span><span class="price-val">100 lei</span></div>
+      </div>
+      <div>
+        <div class="price-row"><span class="price-name">Fese parțial</span><span class="price-dots"></span><span class="price-val">60 lei</span></div>
+        <div class="price-row"><span class="price-name">Fese total</span><span class="price-dots"></span><span class="price-val">120 lei</span></div>
+      </div>
+    </div>
+    <p class="price-section-title">Picioare &amp; Full Body</p>
+    <div class="price-cols">
+      <div>
+        <div class="price-row"><span class="price-name">Gambe (genunchi inclus)</span><span class="price-dots"></span><span class="price-val">140 lei</span></div>
+        <div class="price-row"><span class="price-name">Coapse (genunchi inclus)</span><span class="price-dots"></span><span class="price-val">140 lei</span></div>
+        <div class="price-row"><span class="price-name">Picioare integral</span><span class="price-dots"></span><span class="price-val">280 lei</span></div>
+      </div>
+      <div>
+        <div class="price-row"><span class="price-name">Full body mini</span><span class="price-dots"></span><span class="price-val">300 lei</span></div>
+        <div class="price-row"><span class="price-name">Full body</span><span class="price-dots"></span><span class="price-val">400 lei</span></div>
+      </div>
+    </div>
+    <div class="pricing-cta">
+      <a href="tel:0724310818" class="btn-gold">Programează-te acum</a>
+    </div>
+  </div>
+
+  <!-- DOMNI -->
+  <div class="pricing-panel" id="tab-domni">
+    <p class="price-section-title">Prețuri individuale — Bărbați</p>
+    <div class="price-cols">
+      <div>
+        <div class="price-row"><span class="price-name">Axile</span><span class="price-dots"></span><span class="price-val">90 lei</span></div>
+        <div class="price-row"><span class="price-name">Umeri</span><span class="price-dots"></span><span class="price-val">90 lei</span></div>
+        <div class="price-row"><span class="price-name">Piept</span><span class="price-dots"></span><span class="price-val">100 lei</span></div>
+        <div class="price-row"><span class="price-name">Abdomen</span><span class="price-dots"></span><span class="price-val">150 lei</span></div>
+        <div class="price-row"><span class="price-name">Spate total</span><span class="price-dots"></span><span class="price-val">290 lei</span></div>
+        <div class="price-row"><span class="price-name">Brațe parțial</span><span class="price-dots"></span><span class="price-val">140 lei</span></div>
+        <div class="price-row"><span class="price-name">Brațe total</span><span class="price-dots"></span><span class="price-val">280 lei</span></div>
+      </div>
+      <div>
+        <div class="price-row"><span class="price-name">Gambe (genunchi inclus)</span><span class="price-dots"></span><span class="price-val">170 lei</span></div>
+        <div class="price-row"><span class="price-name">Coapse (genunchi inclus)</span><span class="price-dots"></span><span class="price-val">170 lei</span></div>
+        <div class="price-row"><span class="price-name">Picioare integral</span><span class="price-dots"></span><span class="price-val">320 lei</span></div>
+        <div class="price-row"><span class="price-name">Full body mini</span><span class="price-dots"></span><span class="price-val">550 lei</span></div>
+        <div class="price-row"><span class="price-name">Full body</span><span class="price-dots"></span><span class="price-val">850 lei</span></div>
+      </div>
+    </div>
+    <div class="price-notice">
+      <p>Full body mini include: axile, piept, abdomen, spate total, umeri. Full body include: axile, piept, abdomen, umeri, spate total, brațe integral, picioare integral.</p>
+    </div>
+    <div class="pricing-cta">
+      <a href="tel:0724310818" class="btn-gold">Programează-te acum</a>
+    </div>
+  </div>
+
+  <!-- PACHETE -->
+  <div class="pricing-panel" id="tab-pachete">
+    <p class="price-section-title">Pachete combinate — Doamne &amp; Domni</p>
+    <div class="package-grid">
+      <div class="pkg-card fade-in">
+        <div class="pkg-label">Esențial</div>
+        <div class="pkg-price">190 <span>lei</span></div>
+        <div class="pkg-zones">Axile + inghinal total</div>
+      </div>
+      <div class="pkg-card fade-in">
+        <div class="pkg-label">Comfort</div>
+        <div class="pkg-price">250 <span>lei</span></div>
+        <div class="pkg-zones">Axile + inghinal total + gambe</div>
+      </div>
+      <div class="pkg-card fade-in">
+        <div class="pkg-label">Complet</div>
+        <div class="pkg-price">300 <span>lei</span></div>
+        <div class="pkg-zones">Axile + inghinal total + picioare integral</div>
+      </div>
+      <div class="pkg-card fade-in">
+        <div class="pkg-label">Masculin I</div>
+        <div class="pkg-price">200 <span>lei</span></div>
+        <div class="pkg-zones">Piept + abdomen</div>
+      </div>
+      <div class="pkg-card fade-in">
+        <div class="pkg-label">Masculin II</div>
+        <div class="pkg-price">300 <span>lei</span></div>
+        <div class="pkg-zones">Axile + piept + abdomen</div>
+      </div>
+      <div class="pkg-card fade-in">
+        <div class="pkg-label">Masculin Premium</div>
+        <div class="pkg-price">450 <span>lei</span></div>
+        <div class="pkg-zones">Spate total + piept + abdomen + umeri</div>
+      </div>
+    </div>
+    <div class="price-notice">
+      <p>Prețurile se mențin pe toată durata tratamentului, indiferent de numărul de ședințe. Pachetele sunt disponibile atât pentru doamne, cât și pentru domni.</p>
+    </div>
+    <div class="pricing-cta">
+      <a href="tel:0724310818" class="btn-gold">Programează-te acum</a>
+    </div>
+  </div>
+</section>
+
+<!-- TECHNOLOGY -->
+<section id="tech">
+  <div class="tech-inner">
+    <div class="tech-left">
+      <div class="sec-eyebrow fade-in"><span>Tehnologie</span></div>
+      <h2 class="sec-title fade-in">De ce contează<br><em>lungimea de undă</em></h2>
+      <p class="sec-desc fade-in">Nu orice laser funcționează pe orice tip de piele. Aparatura noastră combină trei tehnologii diferite — astfel încât tratamentul să fie eficient indiferent de tonul tău de ten.</p>
+      <div class="wave-list fade-in">
+        <div class="wave-item">
+          <div class="wave-nm">755 nm</div>
+          <div class="wave-info">
+            <h4>Alexandrite</h4>
+            <p>Ideal pentru tenul deschis, eficient pe firele de păr fine și pigmentate. Absorbție ridicată în melanină.</p>
+          </div>
+        </div>
+        <div class="wave-item">
+          <div class="wave-nm">808 nm</div>
+          <div class="wave-info">
+            <h4>Diodă</h4>
+            <p>Versatilă și profundă — funcționează pe o gamă largă de tonuri, cu penetrare excelentă în folicul pilos.</p>
+          </div>
+        </div>
+        <div class="wave-item">
+          <div class="wave-nm">1064 nm</div>
+          <div class="wave-info">
+            <h4>Nd:YAG</h4>
+            <p>Singura lungime de undă sigură clinic pentru pielea ciocolatie sau neagră (tipurile V–VI). Recunoscută la nivel internațional pentru tratamentul pielii închise la culoare.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="tech-right fade-in">
+      <div class="cert-box">
+        <div class="cert-icon">🏅</div>
+        <h3>Echipament profesional, certificat medical</h3>
+        <p>Lucrăm exclusiv cu aparatură profesională, certificată și testată clinic. Fiecare ședință urmează un protocol standardizat pentru siguranța maximă a pielii tale.</p>
+      </div>
+      <div class="skin-types">
+        <h4>Tipuri de ten compatibile — Fitzpatrick I–VI</h4>
+        <div class="skin-row">
+          <span class="skin-pill on">Tip I</span>
+          <span class="skin-pill on">Tip II</span>
+          <span class="skin-pill on">Tip III</span>
+          <span class="skin-pill on">Tip IV</span>
+          <span class="skin-pill on">Tip V</span>
+          <span class="skin-pill on">Tip VI</span>
+        </div>
+        <p style="font-size:11px;color:var(--text-light);margin-top:14px;line-height:1.7;font-weight:300">Nd:YAG permite tratamentul în siguranță al pielii foarte închise — o capabilitate pe care nu orice salon o are.</p>
+      </div>
+      <div class="cert-box">
+        <h3>Prețul fix, garantat</h3>
+        <p>Prețul stabilit la prima ședință rămâne neschimbat pe toată durata tratamentului. Nu renegociem la fiecare vizită — respectul față de clienții noștri e inclus în preț.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section id="reviews">
+  <div class="reviews-header">
+    <div>
+      <div class="sec-eyebrow fade-in"><span>Recenzii</span></div>
+      <h2 class="sec-title fade-in" style="margin-bottom:0">Ce spun<br><em>clientele noastre</em></h2>
+    </div>
+  </div>
+
+  <!-- Review cards — populated via JS from localStorage -->
+  <div class="reviews-grid fade-in" id="reviewsGrid">
+    <div class="reviews-empty">
+      <p>Fii prima care lasă o recenzie.</p>
+      <span>Experiența ta contează pentru cei care urmează.</span>
+    </div>
+  </div>
+
+  <!-- Add review form -->
+  <div class="add-review fade-in">
+    <h3 class="add-review-title">Lasă o recenzie</h3>
+    <p class="add-review-sub">Ai fost la SkinSign Beauty? Spune-ne cum a fost — experiența ta ajută alte persoane să ia decizia potrivită.</p>
+    <div class="review-form" id="reviewForm">
+      <div class="form-group">
+        <label class="form-label">Numele tău</label>
+        <input class="form-input" id="rName" type="text" placeholder="ex. Maria P." maxlength="40"/>
+      </div>
+      <div class="form-group">
+        <label class="form-label">Zona tratată</label>
+        <input class="form-input" id="rZone" type="text" placeholder="ex. Axile, picioare" maxlength="50"/>
+      </div>
+      <div class="form-group full">
+        <label class="form-label">Calificativ</label>
+        <div class="star-select" id="starSelect">
+          <button class="star-btn" data-v="1" aria-label="1 stea">★</button>
+          <button class="star-btn" data-v="2" aria-label="2 stele">★</button>
+          <button class="star-btn" data-v="3" aria-label="3 stele">★</button>
+          <button class="star-btn" data-v="4" aria-label="4 stele">★</button>
+          <button class="star-btn" data-v="5" aria-label="5 stele">★</button>
+        </div>
+      </div>
+      <div class="form-group full">
+        <label class="form-label">Recenzia ta</label>
+        <textarea class="form-textarea" id="rText" placeholder="Descrie experiența ta — ce te-a surprins, cum te-ai simțit, ce rezultate ai obținut..." maxlength="400"></textarea>
+      </div>
+      <div class="form-group full">
+        <button class="form-submit" id="submitReview">Trimite recenzia</button>
+        <div class="review-success" id="reviewSuccess">Mulțumim! Recenzia ta a fost adăugată. 🌟</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <h2 class="contact-intro fade-in">Pielea ta merită<br><em>o decizie bună.</em></h2>
+  <p class="contact-sub fade-in">Programează o consultație fără obligații. Îți explicăm exact ce să te aștepți, câte ședințe sunt necesare și care e cel mai bun protocol pentru tipul tău de piele.</p>
+  <div class="contact-ctas fade-in">
+    <a href="tel:0724310818" class="btn-gold">Sună acum · 0724 310 818</a>
+    <a href="https://www.instagram.com/skinsignbeauty/" target="_blank" class="btn-outline">Instagram · @skinsignbeauty</a>
+  </div>
+  <div class="contact-info fade-in">
+    <div class="info-item">
+      <span class="info-label">Telefon</span>
+      <span class="info-value"><a href="tel:0724310818">0724 310 818</a></span>
+    </div>
+    <div class="info-item">
+      <span class="info-label">Adresă</span>
+      <span class="info-value">Strada Berzei 8F, Brașov</span>
+    </div>
+    <div class="info-item">
+      <span class="info-label">Instagram</span>
+      <span class="info-value"><a href="https://www.instagram.com/skinsignbeauty/" target="_blank">@skinsignbeauty</a></span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <span class="footer-copy">© 2025 SkinSign Beauty · Brașov</span>
+  <div class="footer-links">
+    <a href="tel:0724310818">0724 310 818</a>
+    <a href="https://www.instagram.com/skinsignbeauty/" target="_blank">Instagram</a>
+    <a href="https://maps.google.com/?q=Strada+Berzei+8F+Brasov" target="_blank">Hartă</a>
+  </div>
+</footer>
+
+<script>
+// NAV
+const nav=document.getElementById('mainNav');
+window.addEventListener('scroll',()=>{nav.classList.toggle('scrolled',window.scrollY>30)});
+
+// HAMBURGER
+const ham=document.getElementById('hamburger'),mob=document.getElementById('mobileMenu');
+ham.addEventListener('click',()=>{ham.classList.toggle('open');mob.classList.toggle('open');document.body.style.overflow=mob.classList.contains('open')?'hidden':''});
+document.querySelectorAll('.mob-link').forEach(l=>{l.addEventListener('click',()=>{ham.classList.remove('open');mob.classList.remove('open');document.body.style.overflow=''})});
+
+// FADE IN
+const obs=new IntersectionObserver((entries)=>{entries.forEach((e,i)=>{if(e.isIntersecting){setTimeout(()=>e.target.classList.add('visible'),i*70);obs.unobserve(e.target)}})},{threshold:0.1});
+document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+
+// TABS
+document.querySelectorAll('.tab-btn').forEach(btn=>{btn.addEventListener('click',()=>{document.querySelectorAll('.tab-btn').forEach(b=>b.classList.remove('active'));document.querySelectorAll('.pricing-panel').forEach(p=>p.classList.remove('active'));btn.classList.add('active');document.getElementById('tab-'+btn.dataset.tab).classList.add('active')})});
+
+// STAR SELECT
+let selectedStars=0;
+document.querySelectorAll('.star-btn').forEach(btn=>{
+  btn.addEventListener('click',()=>{selectedStars=parseInt(btn.dataset.v);updateStars()});
+  btn.addEventListener('mouseenter',()=>highlightStars(parseInt(btn.dataset.v)));
+  btn.addEventListener('mouseleave',()=>updateStars());
+});
+function highlightStars(n){document.querySelectorAll('.star-btn').forEach(b=>{b.classList.toggle('active',parseInt(b.dataset.v)<=n)})}
+function updateStars(){document.querySelectorAll('.star-btn').forEach(b=>{b.classList.toggle('active',parseInt(b.dataset.v)<=selectedStars)})}
+
+// REVIEWS - localStorage
+const REVIEWS_KEY='skinsign_reviews';
+function getReviews(){try{return JSON.parse(localStorage.getItem(REVIEWS_KEY))||[]}catch{return[]}}
+function saveReviews(r){try{localStorage.setItem(REVIEWS_KEY,JSON.stringify(r))}catch{}}
+function renderReviews(){
+  const grid=document.getElementById('reviewsGrid');
+  const reviews=getReviews();
+  if(!reviews.length){
+    grid.innerHTML='<div class="reviews-empty"><p>Fii prima care lasă o recenzie.</p><span>Experiența ta contează pentru cei care urmează.</span></div>';
+    return;
+  }
+  grid.innerHTML=reviews.map(r=>`
+    <div class="review-card">
+      <div class="review-stars">${'<span class="star">★</span>'.repeat(r.stars)}</div>
+      <p class="review-text">"${escHtml(r.text)}"</p>
+      <div class="review-author">${escHtml(r.name)}${r.zone?' · <span style="font-weight:200;text-transform:none;letter-spacing:0.05em;font-size:10px;color:var(--muted)">'+escHtml(r.zone)+'</span>':''}</div>
+      <div class="review-date">${r.date}</div>
+    </div>
+  `).join('');
+}
+function escHtml(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;')}
+function formatDate(){const d=new Date();return d.toLocaleDateString('ro-RO',{year:'numeric',month:'long',day:'numeric'})}
+
+document.getElementById('submitReview').addEventListener('click',()=>{
+  const name=document.getElementById('rName').value.trim();
+  const zone=document.getElementById('rZone').value.trim();
+  const text=document.getElementById('rText').value.trim();
+  if(!name||!text||!selectedStars){
+    alert('Te rugăm completează numele, recenzia și calificativul cu stele.');
+    return;
+  }
+  const reviews=getReviews();
+  reviews.unshift({name,zone,text,stars:selectedStars,date:formatDate()});
+  saveReviews(reviews);
+  renderReviews();
+  document.getElementById('rName').value='';
+  document.getElementById('rZone').value='';
+  document.getElementById('rText').value='';
+  selectedStars=0;
+  updateStars();
+  const success=document.getElementById('reviewSuccess');
+  success.style.display='block';
+  setTimeout(()=>{success.style.display='none'},4000);
+});
+
+renderReviews();
+</script>
+</body>
+</html>
